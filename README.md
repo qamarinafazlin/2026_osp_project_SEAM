@@ -123,7 +123,7 @@ Open <http://127.0.0.1:5000> in your browser.
 | [Name] | [@qamarinafazlin](https://github.com/qamarinafazlin) | 
 | [Yuzana Win] | [[@yuzanawinnnn](https://github.com/yuzanawinnnn)] | 
 | [Name] | [[@gunbileganudari151-a11y](https://github.com/gunbileganudari151-a11y)] | 
-| [Name] | [[@fatinsaraaa](https://github.com/fatinsaraaa)] | 
+| [Name] | [@fatinsaraaa](https://github.com/fatinsaraaa) | 
 
 ## License
 
